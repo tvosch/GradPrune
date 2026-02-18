@@ -150,8 +150,8 @@ def merge_pairwise_aggressive(layers, lora_dict, merge_pairs, device, alpha=0.5)
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--model_path", type=str, default="meta-llama/Llama-3.1-8B-Instruct")
-    parser.add_argument("--lora_a_template", type=str, default="/scratch-shared/thomaso/swift/alpaca-nl/lora_grad_lora_a_step{step}_llama.pth")
-    parser.add_argument("--lora_b_template", type=str, default="/scratch-shared/thomaso/swift/alpaca-nl/lora_grad_lora_b_step{step}_llama.pth")
+    parser.add_argument("--lora_a_template", type=str, default="lora_grad_lora_a_step{step}_llama.pth")
+    parser.add_argument("--lora_b_template", type=str, default="lora_grad_lora_b_step{step}_llama.pth")
     parser.add_argument("--num_steps", type=int, default=40)
     parser.add_argument("--merge_mode", type=str, default="pairwise", 
                        choices=["single", "pairwise", "pairwise_aggressive"], 
